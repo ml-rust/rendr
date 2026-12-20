@@ -1,0 +1,23 @@
+[package]
+name = "rendr"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Runtime-agnostic, dtype-agnostic retained layer-tree compositor and 2D vector renderer"
+license = "Apache-2.0"
+repository = "https://github.com/ml-rust/rendr"
+readme = "README.md"
+keywords = ["compositor", "renderer", "vector", "graphics", "wgpu"]
+categories = ["graphics", "rendering"]
+
+[features]
+default = []
+# Optional GPU-accelerated compositor backend using wgpu.
+wgpu = ["dep:wgpu"]
+
+[dependencies]
+wgpu = { version = "30.0.2", optional = true }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"

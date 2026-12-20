@@ -1,0 +1,11 @@
+# Rust build artifacts
+/target/
+/target-*/
+
+# Local cargo overrides
+.cargo/*
+!.cargo/config.toml.example
+
+# Agent session state
+.claude/
+.agents/

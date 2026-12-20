@@ -1,0 +1,6 @@
+# Copy to .cargo/config.toml to keep build artifacts and test scratch on local NVMe.
+[build]
+target-dir = "/mnt/target-shared/rendr"
+
+[env]
+TMPDIR = "/mnt/tmp"
